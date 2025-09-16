@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Revista Digital — USMP</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&family=Roboto+Slab:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><a href="index.html">FIA <span>USMP</span></a></div>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="ciencia.html">Ciencia</a>
+        <a href="cultura.html">Cultura</a>
+        <a href="tecnologia.html">Tecnología</a>
+      </nav>
+      <button id="btn-buscar" class="btn-icon" aria-label="Buscar">🔍</button>
+    </div>
+
+    <div id="search-row" class="search-row" aria-hidden="true">
+      <div class="container">
+        <input type="text" id="buscar" placeholder="Buscar artículos" />
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdXpfZEIr3Qvf5KGRjM9rObWPBKA94SGBoig&s" alt="USMP" />
+          <div class="hero-content">
+            <h1>Más sobre sobre la USMP</h1>
+            <p>Para mas información...</p>
+            <a class="btn" href="ciencia.html">Leer más</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="latest container">
+      <h2>Últimos artículos</h2>
+      <div class="cards" id="latest-list">
+      </div>
+      <div class="paginacion" id="home-pagination"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 USMP</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+  <script>$(function(){ initHome(); });</script>
+</body>
+</html>
